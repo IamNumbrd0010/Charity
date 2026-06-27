@@ -1,0 +1,6 @@
+{
+  "name": "Global Stewardship Foundation",
+  "description": "Official website of the Global Stewardship Foundation, dedicated to securing futures and nurturing potential of vulnerable children worldwide through education, healthcare, and sanctuary.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
